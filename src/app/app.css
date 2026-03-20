@@ -1,0 +1,246 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.tarjeta {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #333;
+}
+
+.tarjeta.modo-oscuro {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #f0f0f0;
+}
+
+.foto-container {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.foto-perfil {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.foto-perfil:hover {
+  transform: scale(1.05);
+}
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 5px;
+  color: white;
+}
+
+.tarjeta.modo-oscuro h1 {
+  color: white;
+}
+
+.carrera {
+  text-align: center;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 20px;
+}
+
+.tarjeta.modo-oscuro .carrera {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.datos-contacto {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.tarjeta.modo-oscuro .datos-contacto {
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+}
+
+.datos-contacto p {
+  margin: 8px 0;
+}
+
+.datos-contacto a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.tarjeta.modo-oscuro .datos-contacto a {
+  color: #9b87f5;
+}
+
+.seccion {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 20px;
+  border-radius: 15px;
+  margin: 20px 0;
+}
+
+.tarjeta.modo-oscuro .seccion {
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+}
+
+.seccion h2 {
+  margin-bottom: 15px;
+  color: #667eea;
+  border-left: 4px solid #667eea;
+  padding-left: 10px;
+}
+
+.tarjeta.modo-oscuro .seccion h2 {
+  color: #9b87f5;
+  border-left-color: #9b87f5;
+}
+
+.skills-lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+}
+
+.skills-lista li {
+  background: #667eea;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.tarjeta.modo-oscuro .skills-lista li {
+  background: #9b87f5;
+  color: #1a1a2e;
+}
+
+.proyecto {
+  background: rgba(102, 126, 234, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.tarjeta.modo-oscuro .proyecto {
+  background: rgba(155, 135, 245, 0.2);
+}
+
+.proyecto h3 {
+  color: #667eea;
+  margin-bottom: 8px;
+}
+
+.tarjeta.modo-oscuro .proyecto h3 {
+  color: #9b87f5;
+}
+
+.btn-toggle, .btn-darkmode, .btn-frase {
+  display: inline-block;
+  margin: 10px 5px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.btn-toggle {
+  background: #667eea;
+  color: white;
+}
+
+.btn-darkmode {
+  background: #ff6b6b;
+  color: white;
+}
+
+.btn-frase {
+  background: #4ecdc4;
+  color: white;
+}
+
+.btn-toggle:hover, .btn-darkmode:hover, .btn-frase:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.frase-container {
+  text-align: center;
+  margin: 20px 0;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+}
+
+.tarjeta.modo-oscuro .frase-container {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.frase {
+  font-size: 1.1rem;
+  font-style: italic;
+  margin-bottom: 10px;
+  color: white;
+  font-weight: bold;
+}
+
+.info-adicional {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 15px;
+  border-radius: 15px;
+  margin: 15px 0;
+  animation: fadeIn 0.5s ease;
+}
+
+.tarjeta.modo-oscuro .info-adicional {
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .tarjeta {
+    margin: 20px;
+    padding: 20px;
+  }
+  
+  h1 {
+    font-size: 1.5rem;
+  }
+  
+  .skills-lista li {
+    font-size: 0.8rem;
+    padding: 6px 12px;
+  }
+}
