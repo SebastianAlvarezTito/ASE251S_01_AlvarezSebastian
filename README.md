@@ -1,59 +1,44 @@
-# TarjetaPresentacion
+# 🎴 Tarjeta de Presentación Interactiva - Sebastian Alvarez
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.3.
+[![Angular](https://img.shields.io/badge/Angular-21.2.3-DD0031?style=flat&logo=angular&logoColor=white)](https://angular.io/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)](https://www.w3.org/Style/CSS/)
 
-## Development server
+Tarjeta de presentación interactiva desarrollada con **Angular** como parte del curso **PROGRAMACIÓN FRONT END**. Este proyecto implementa una interfaz dinámica y responsiva con múltiples funcionalidades interactivas.
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
-```
+## 👤 Acerca del Proyecto
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### Autor
+**Sebastian Alejandro Alvarez Tito**
 
-## Code scaffolding
+### Curso
+**PROGRAMACIÓN FRONT END** - Análisis de Sistemas Empresariales
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### Semestre
+**3er Ciclo**
 
-```bash
-ng generate component component-name
-```
+---
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## ✨ Características Interactivas
 
-```bash
-ng generate --help
-```
+| Funcionalidad | Descripción |
+|---------------|-------------|
+| 🌙 **Modo Oscuro/Claro** | Cambia la apariencia de la tarjeta con un solo clic |
+| 💬 **Frases Dinámicas** | Rota entre 5 frases profesionales motivadoras |
+| ℹ️ **Info Adicional** | Muestra/oculta datos extras como edad, idiomas y hobbies |
+| 🎨 **Diseño Responsivo** | Se adapta perfectamente a dispositivos móviles |
+| 🔗 **Enlaces Sociales** | Acceso directo a GitHub y LinkedIn |
 
-## Building
+---
 
-To build the project run:
+## 🛠️ Tecnologías Utilizadas
 
-```bash
-ng build
-```
+<p align="left">
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular">
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+</p>
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
